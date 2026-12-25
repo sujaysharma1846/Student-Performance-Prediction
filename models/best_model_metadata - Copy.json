@@ -1,0 +1,104 @@
+{
+  "selected_model": "Logistic Regression",
+  "source_model_file": "models/logistic_regression.joblib",
+  "best_model_file": "models/best_model.joblib",
+  "selection_rule": "Highest test F1-score (Pass=1), considering Fail-class recall when models are within 0.02 F1.",
+  "selection_rationale": "Models within 0.02 of the highest test F1-score (0.7611): Logistic Regression (F1=0.7611, Fail recall=0.3462), Random Forest (F1=0.7603, Fail recall=0.1538). Selected Logistic Regression for having the highest Fail-class recall (0.3462) among top F1 contenders.",
+  "random_state": 42,
+  "expected_raw_features": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "excluded_leakage_columns": [
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "target_mapping": {
+    "0": "Fail (G3 < 10)",
+    "1": "Pass (G3 >= 10)"
+  },
+  "test_metrics": {
+    "accuracy": 0.6582278481012658,
+    "precision": 0.7166666666666667,
+    "recall": 0.8113207547169812,
+    "f1_score": 0.7610619469026548,
+    "roc_auc": 0.588534107402032,
+    "fail_precision": 0.47368421052631576,
+    "fail_recall": 0.34615384615384615,
+    "fail_f1": 0.4,
+    "macro_f1": 0.5805309734513274,
+    "weighted_f1": 0.6422314327321608,
+    "confusion_matrix": {
+      "matrix": [
+        [
+          9,
+          17
+        ],
+        [
+          10,
+          43
+        ]
+      ],
+      "tn": 9,
+      "fp": 17,
+      "fn": 10,
+      "tp": 43
+    },
+    "classification_report": {
+      "Fail (0)": {
+        "precision": 0.47368421052631576,
+        "recall": 0.34615384615384615,
+        "f1-score": 0.4,
+        "support": 26.0
+      },
+      "Pass (1)": {
+        "precision": 0.7166666666666667,
+        "recall": 0.8113207547169812,
+        "f1-score": 0.7610619469026548,
+        "support": 53.0
+      },
+      "accuracy": 0.6582278481012658,
+      "macro avg": {
+        "precision": 0.5951754385964912,
+        "recall": 0.5787373004354137,
+        "f1-score": 0.5805309734513274,
+        "support": 79.0
+      },
+      "weighted avg": {
+        "precision": 0.6366977570508551,
+        "recall": 0.6582278481012658,
+        "f1-score": 0.6422314327321608,
+        "support": 79.0
+      }
+    }
+  }
+}

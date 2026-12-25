@@ -1,0 +1,192 @@
+{
+  "raw_data_path": "data/raw/student-mat.csv",
+  "raw_data_sha256": "e47f9ee225e1ee6e69b7564e6dac7123e80b8486677fe111f351964cef5dec80",
+  "csv_delimiter": ";",
+  "raw_shape": [
+    395,
+    33
+  ],
+  "missing_values_raw": 0,
+  "duplicate_rows_raw": 0,
+  "excluded_leakage_columns": [
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "target_column": "target",
+  "target_definition": "Pass (1) if G3 >= 10 else Fail (0)",
+  "pass_threshold": 10,
+  "test_size": 0.2,
+  "random_state": 42,
+  "stratified_split": true,
+  "input_feature_count": 30,
+  "numeric_features": [
+    "age",
+    "Medu",
+    "Fedu",
+    "traveltime",
+    "studytime",
+    "failures",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "categorical_features": [
+    "school",
+    "sex",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic"
+  ],
+  "processed_feature_count": 56,
+  "processed_feature_names": [
+    "num__age",
+    "num__Medu",
+    "num__Fedu",
+    "num__traveltime",
+    "num__studytime",
+    "num__failures",
+    "num__famrel",
+    "num__freetime",
+    "num__goout",
+    "num__Dalc",
+    "num__Walc",
+    "num__health",
+    "num__absences",
+    "cat__school_GP",
+    "cat__school_MS",
+    "cat__sex_F",
+    "cat__sex_M",
+    "cat__address_R",
+    "cat__address_U",
+    "cat__famsize_GT3",
+    "cat__famsize_LE3",
+    "cat__Pstatus_A",
+    "cat__Pstatus_T",
+    "cat__Mjob_at_home",
+    "cat__Mjob_health",
+    "cat__Mjob_other",
+    "cat__Mjob_services",
+    "cat__Mjob_teacher",
+    "cat__Fjob_at_home",
+    "cat__Fjob_health",
+    "cat__Fjob_other",
+    "cat__Fjob_services",
+    "cat__Fjob_teacher",
+    "cat__reason_course",
+    "cat__reason_home",
+    "cat__reason_other",
+    "cat__reason_reputation",
+    "cat__guardian_father",
+    "cat__guardian_mother",
+    "cat__guardian_other",
+    "cat__schoolsup_no",
+    "cat__schoolsup_yes",
+    "cat__famsup_no",
+    "cat__famsup_yes",
+    "cat__paid_no",
+    "cat__paid_yes",
+    "cat__activities_no",
+    "cat__activities_yes",
+    "cat__nursery_no",
+    "cat__nursery_yes",
+    "cat__higher_no",
+    "cat__higher_yes",
+    "cat__internet_no",
+    "cat__internet_yes",
+    "cat__romantic_no",
+    "cat__romantic_yes"
+  ],
+  "split_shapes": {
+    "X_train_raw": [
+      316,
+      30
+    ],
+    "X_test_raw": [
+      79,
+      30
+    ],
+    "X_train_processed": [
+      316,
+      56
+    ],
+    "X_test_processed": [
+      79,
+      56
+    ],
+    "y_train": [
+      316
+    ],
+    "y_test": [
+      79
+    ]
+  },
+  "class_distribution": {
+    "overall": {
+      "Fail (0)": {
+        "count": 130,
+        "percentage": 32.91
+      },
+      "Pass (1)": {
+        "count": 265,
+        "percentage": 67.09
+      }
+    },
+    "train": {
+      "Fail (0)": {
+        "count": 104,
+        "percentage": 32.91
+      },
+      "Pass (1)": {
+        "count": 212,
+        "percentage": 67.09
+      }
+    },
+    "test": {
+      "Fail (0)": {
+        "count": 26,
+        "percentage": 32.91
+      },
+      "Pass (1)": {
+        "count": 53,
+        "percentage": 67.09
+      }
+    }
+  },
+  "saved_artifacts": [
+    "data/processed/student_mat_cleaned.csv",
+    "data/processed/X_train_raw.csv",
+    "data/processed/X_test_raw.csv",
+    "data/processed/X_train_processed.csv",
+    "data/processed/X_test_processed.csv",
+    "data/processed/y_train.csv",
+    "data/processed/y_test.csv",
+    "data/processed/preprocessor.joblib",
+    "data/processed/preprocessing_metadata.json"
+  ],
+  "saved_figures": [
+    "reports/figures/g3_grade_distribution.png",
+    "reports/figures/target_class_distribution.png",
+    "reports/figures/pass_rate_by_failures_and_studytime.png",
+    "reports/figures/absences_by_performance.png",
+    "reports/figures/categorical_pass_rates.png",
+    "reports/figures/numerical_correlation_with_target.png",
+    "reports/figures/numerical_correlation_heatmap.png"
+  ]
+}
